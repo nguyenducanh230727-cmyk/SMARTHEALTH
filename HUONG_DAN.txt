@@ -1,0 +1,9 @@
+BEP CALO - HUONG DAN CHAY
+1. Giai nen file zip, mo terminal trong thu muc calo_app
+2. pip install -r requirements.txt
+3. python app.py
+4. Mo trinh duyet: http://127.0.0.1:5000
+
+- Anh that cho mon an: bo file .jpg vao thu muc static/foods/ (vi du pho-bo.jpg, com-trang.jpg).
+
+- Tai khoan: du lieu luu trong users.db (kem secret.key) canh app.py. Giu 2 file nay khi cap nhat app.
